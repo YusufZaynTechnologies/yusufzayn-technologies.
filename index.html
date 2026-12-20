@@ -8,15 +8,11 @@
 
     <meta name="description" content="YusufZayn Technologies delivers innovative software development, web design, cybersecurity, and artificial intelligence solutions for businesses and individuals worldwide.">
 
-    <meta name="keywords" content="YusufZayn Technologies, Software Development, Web Development, Cybersecurity, Artificial Intelligence, Digital Solutions">
+    <meta name="keywords" content="YusufZayn Technologies, Software Development, Web Design, Cybersecurity, Artificial Intelligence">
 
     <meta name="author" content="Yusuf Mohammed Auwal">
-    <meta name="theme-color" content="#080D1A">
 
-    <meta property="og:title" content="YusufZayn Technologies">
-    <meta property="og:description" content="Technology • Innovation • Security. Building innovative digital solutions worldwide.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://yusufzayntechnologies.github.io/yusufzayn-technologies./">
+    <meta name="theme-color" content="#080D1A">
 
     <title>YusufZayn Technologies | Technology • Innovation • Security</title>
 
@@ -25,9 +21,12 @@
 
 <body>
 
+    <!-- HEADER -->
+
     <header>
+
         <div class="logo-mark" aria-label="YusufZayn logo">
-            <span class="moon">☾</span>
+            <span class="moon"></span>
             <span class="star">★</span>
         </div>
 
@@ -36,118 +35,265 @@
         </h1>
 
         <p>Technology • Innovation • Security</p>
+
     </header>
 
-    <nav aria-label="Main navigation">
+
+    <!-- NAVIGATION -->
+
+    <nav aria-label="Main Navigation">
+
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+
     </nav>
+
 
     <main>
 
-        <section id="home">
-            <h2>Welcome to YusufZayn Technologies</h2>
+        <!-- HOME SECTION -->
 
-            <p>We Build the Future with Technology.</p>
+        <section id="home">
+
+            <h2>We Build the Future with Technology.</h2>
 
             <p>
-                We create innovative digital solutions
-                to help businesses and individuals grow.
+                We create innovative digital solutions to help
+                businesses and individuals grow.
+            </p>
+
+            <p>
+                Empowering the future through technology,
+                creativity and innovation.
             </p>
 
             <a href="#services">Explore Our Services</a>
+
             <a href="#contact">Contact Us</a>
+
         </section>
 
+
+        <!-- ABOUT SECTION -->
+
         <section id="about">
+
             <h2>About Us</h2>
 
             <p>
                 YusufZayn Technologies is a technology company
                 focused on innovation, software development,
-                cybersecurity and digital transformation.
+                cybersecurity, artificial intelligence and
+                digital transformation.
             </p>
+
+            <p>
+                Our mission is to develop reliable and innovative
+                digital solutions that create opportunities and
+                make technology accessible to everyone.
+            </p>
+
         </section>
 
+
+        <!-- SERVICES SECTION -->
+
         <section id="services">
+
             <h2>Our Services</h2>
 
             <div class="container">
 
                 <div>
                     <h3>Software Development</h3>
-                    <p>Building reliable software solutions.</p>
+                    <p>
+                        Building modern software solutions
+                        designed to solve real-world problems.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Web Design</h3>
+                    <p>
+                        Creating responsive, professional and
+                        user-friendly websites.
+                    </p>
                 </div>
 
                 <div>
                     <h3>Cybersecurity</h3>
-                    <p>Protecting systems, networks and data.</p>
+                    <p>
+                        Helping individuals and businesses
+                        understand and improve digital security.
+                    </p>
                 </div>
 
                 <div>
                     <h3>Artificial Intelligence</h3>
-                    <p>Building intelligent digital solutions.</p>
+                    <p>
+                        Exploring intelligent technologies
+                        that improve productivity and innovation.
+                    </p>
                 </div>
 
                 <div>
-                    <h3>Web Development</h3>
-                    <p>Creating modern and responsive websites.</p>
+                    <h3>Mobile Applications</h3>
+                    <p>
+                        Developing useful mobile application
+                        concepts for Android and iOS platforms.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Digital Solutions</h3>
+                    <p>
+                        Delivering technology-driven solutions
+                        for modern business challenges.
+                    </p>
                 </div>
 
             </div>
+
         </section>
 
+
+        <!-- PROJECTS SECTION -->
+
+        <section id="projects">
+
+            <h2>Our Projects</h2>
+
+            <div class="container">
+
+                <div>
+                    <h3>YusufZayn Technologies Website</h3>
+                    <p>
+                        Our official technology company website,
+                        built to showcase our vision and services.
+                    </p>
+                    <p>
+                        <strong>Status:</strong> Active Development
+                    </p>
+                </div>
+
+                <div>
+                    <h3>YusufZayn AI</h3>
+                    <p>
+                        An artificial intelligence project
+                        designed to make intelligent technology
+                        more accessible.
+                    </p>
+                    <p>
+                        <strong>Status:</strong> Planning
+                    </p>
+                </div>
+
+                <div>
+                    <h3>YusufZayn Applications</h3>
+                    <p>
+                        A collection of planned digital
+                        applications designed to solve everyday
+                        problems.
+                    </p>
+                    <p>
+                        <strong>Status:</strong> Planning
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
         <section id="contact">
+
             <h2>Contact Us</h2>
 
-            <p>Have a project or question? Get in touch with us.</p>
+            <p>
+                Have a project or business inquiry?
+                Send us a message.
+            </p>
 
-            <form id="contactForm" novalidate>
+            <form id="contactForm" onsubmit="return false;">
 
-                <label for="visitorInput">Your Name</label>
+                <!-- NAME -->
+
+                <label for="visitorInput">Full Name</label>
 
                 <input
                     type="text"
                     id="visitorInput"
-                    placeholder="Enter your name"
-                    maxlength="80"
+                    name="visitorInput"
+                    placeholder="Enter your full name"
                     autocomplete="name"
+                    minlength="2"
+                    maxlength="80"
+                    required
                 >
 
+
+                <!-- HONEYPOT SPAM PROTECTION -->
+
                 <div class="website-check" aria-hidden="true">
-                    <label for="website">Leave this field empty</label>
+
+                    <label for="website" class="website-check">
+                        Leave this field empty
+                    </label>
 
                     <input
                         type="text"
                         id="website"
                         name="website"
+                        class="website-check"
                         tabindex="-1"
                         autocomplete="off"
                     >
+
                 </div>
+
+
+                <!-- EMAIL -->
 
                 <label for="visitorEmail">Email Address</label>
 
                 <input
                     type="email"
                     id="visitorEmail"
+                    name="visitorEmail"
                     placeholder="Enter your email"
                     autocomplete="email"
                     maxlength="100"
+                    required
                 >
+
+
+                <!-- MESSAGE -->
 
                 <label for="visitorMessage">Your Message</label>
 
                 <textarea
                     id="visitorMessage"
+                    name="visitorMessage"
                     placeholder="Write your message"
                     rows="5"
                     maxlength="1000"
+                    required
                 ></textarea>
 
-                <p id="characterCount">0 / 1000 characters</p>
+
+                <!-- CHARACTER COUNTER -->
+
+                <p id="characterCount">
+                    0 words | 0 / 1000 characters
+                </p>
+
+
+                <!-- SEND BUTTON -->
 
                 <button
                     type="button"
@@ -157,14 +303,22 @@
                     Send Message
                 </button>
 
+
+                <!-- FORM STATUS -->
+
                 <p id="formStatus" aria-live="polite"></p>
 
             </form>
+
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
+
         <h3>YusufZayn Technologies</h3>
 
         <p>Technology • Innovation • Security</p>
@@ -181,14 +335,24 @@
             <a href="terms.html">Terms & Conditions</a>
         </p>
 
-        <p>© 2026 YusufZayn Technologies. All Rights Reserved.</p>
+        <p>
+            © 2026 YusufZayn Technologies. All Rights Reserved.
+        </p>
 
         <p>
-            Unauthorized copying or reproduction of website content is prohibited.
+            Unauthorized copying or reproduction of website
+            content is prohibited.
         </p>
+
     </footer>
 
+
+    <!-- EMAILJS LIBRARY -->
+
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+
+
+    <!-- CUSTOM JAVASCRIPT -->
 
     <script src="script.js"></script>
 
