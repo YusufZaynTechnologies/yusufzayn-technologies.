@@ -39,26 +39,28 @@ p {
     text-align: center;
 }
 nav {
-    background-color: #17243B;
-    padding: 20px;
+    background: #080D1A;
+    padding: 18px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 25px;
     position: sticky;
     top: 0;
     z-index: 1000;
+    border-bottom: 1px solid #00E600;
 }
 
 nav a {
-    color: #D4AF37;
+    color: #FFFFFF;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: white;
+    color: #00E600;
 }
 
 section {
@@ -77,12 +79,13 @@ section {
 
 .container > div {
     flex: 1 1 180px;
-    background-color: #17243B;
-    border: 1px solid #D4AF37;
-    padding: 10px;
-    border-radius: 10px;
+    background: linear-gradient(145deg, #101B12, #17243B);
+    border: 1px solid #00E600;
+    padding: 15px;
+    border-radius: 12px;
     margin-bottom: 10px;
     transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .container > div:hover {
@@ -90,7 +93,7 @@ section {
 }
 
 button {
-    background-color: #D4AF37;
+    background: #00E600;
     color: #080D1A;
     padding: 14px 28px;
     border: none;
@@ -102,8 +105,9 @@ button {
 }
 
 button:hover {
-    background-color: white;
-    transform: scale(1.05);
+    background: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 230, 0, 0.3);
 }
 
 input, textarea {
@@ -194,11 +198,13 @@ footer {
     background: #17243B;
     box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
 }
-header {
+header header {
     text-align: center;
-    padding: 35px 20px;
-    background: linear-gradient(135deg, #080D1A, #17243B);
-    border-bottom: 2px solid #D4AF37;
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #050505, #101B12, #080D1A);
+    border-bottom: 2px solid #00E600;
+    position: relative;
+    overflow: hidden;
 }
 
 header h1 {
@@ -257,4 +263,229 @@ footer a {
 footer a:hover {
     color: white;
     text-decoration: underline;
+}
+footer {
+    background: linear-gradient(135deg, #050505, #101B12);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 2px solid #00E600;
+}
+
+footer h3 {
+    color: #00E600;
+    font-size: 23px;
+}
+
+footer p {
+    color: #CCCCCC;
+    font-size: 15px;
+}
+.logo-mark {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #00E600;
+    border-radius: 50%;
+    background: #080D1A;
+    box-shadow: 0 0 20px rgba(0, 230, 0, 0.4);
+}
+
+.moon {
+    color: #FFFFFF;
+    font-size: 75px;
+    line-height: 1;
+}
+
+.star {
+    color: #00E600;
+    font-size: 25px;
+    position: absolute;
+    top: 15px;
+    right: 17px;
+}
+.logo-mark {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.logo-mark:hover {
+    transform: scale(1.08) rotate(5deg);
+    box-shadow: 0 0 30px rgba(0, 230, 0, 0.7);
+}
+.brand-green {
+    color: #00E600;
+}
+
+#companyTitle {
+    color: #FFFFFF;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 0 12px rgba(0, 230, 0, 0.2);
+}
+.container > div h3 {
+    color: #00E600;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+a {
+    transition: color 0.3s ease;
+}
+
+a:focus {
+    outline: 2px solid #00E600;
+    outline-offset: 4px;
+}
+
+nav a:hover {
+    text-shadow: 0 0 10px rgba(0, 230, 0, 0.6);
+}
+input, textarea {
+    background: #101B12;
+    color: #FFFFFF;
+    border: 1px solid #00E600;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 16px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #BBBBBB;
+}
+@media (max-width: 600px) {
+    .logo-mark {
+        width: 80px;
+        height: 80px;
+    }
+
+    .moon {
+        font-size: 60px;
+    }
+
+    .star {
+        font-size: 20px;
+    }
+
+    #companyTitle {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px;
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+#formStatus {
+    color: #00E600;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: center;
+    padding: 10px;
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 15px rgba(0, 230, 0, 0.6);
+}
+
+button:disabled {
+    background: #888888;
+    color: #FFFFFF;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+.website-check {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+#characterCount {
+    font-size: 14px;
+    color: #00c853;
+    margin-top: 5px;
+}
+
+/* Professional Contact Form */
+
+#contact {
+    background: linear-gradient(145deg, #101B12, #17243B);
+    border: 1px solid #00E600;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 20px rgba(0, 230, 0, 0.12);
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+#contact label {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 12px;
+}
+
+#contact input,
+#contact textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    background: #080D1A;
+    color: #FFFFFF;
+    border: 1px solid #00E600;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 16px;
+}
+
+#contact textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#contact button {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+#contact #characterCount {
+    width: 100%;
+    max-width: 500px;
+    text-align: right;
+}
+
+#contact #formStatus {
+    width: 100%;
+    max-width: 500px;
+    overflow-wrap: anywhere;
 }

@@ -5,26 +5,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="YusufZayn Technologies provides software development, cybersecurity, artificial intelligence and web development solutions.">
+
+    <meta name="description" content="YusufZayn Technologies delivers innovative software development, web design, cybersecurity, and artificial intelligence solutions for businesses and individuals worldwide.">
+
+    <meta name="keywords" content="YusufZayn Technologies, Software Development, Web Development, Cybersecurity, Artificial Intelligence, Digital Solutions">
+
+    <meta name="author" content="Yusuf Mohammed Auwal">
+    <meta name="theme-color" content="#080D1A">
+
+    <meta property="og:title" content="YusufZayn Technologies">
+    <meta property="og:description" content="Technology • Innovation • Security. Building innovative digital solutions worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yusufzayntechnologies.github.io/yusufzayn-technologies./">
 
     <title>YusufZayn Technologies | Technology • Innovation • Security</title>
 
     <link rel="stylesheet" href="style.css">
-  
 </head>
 
 <body>
 
     <header>
-      <div class="logo">
-    YZ
-      </div>
-        <h1 id="companyTitle">YusufZayn Technologies</h1>
+        <div class="logo-mark" aria-label="YusufZayn logo">
+            <span class="moon">☾</span>
+            <span class="star">★</span>
+        </div>
+
+        <h1 id="companyTitle">
+            Yusuf<span class="brand-green">Zayn</span> Technologies
+        </h1>
+
         <p>Technology • Innovation • Security</p>
-    
     </header>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
@@ -85,63 +99,96 @@
             </div>
         </section>
 
-        
-<section id="contact">
-    <h2>Contact Us</h2>
+        <section id="contact">
+            <h2>Contact Us</h2>
 
-    <p>Have a project or question? Get in touch with us.</p>
+            <p>Have a project or question? Get in touch with us.</p>
 
-    <label for="visitorInput">Your Name</label>
-    <input
-        type="text"
-        id="visitorInput"
-        placeholder="Enter your name"
-        required
-    >
+            <form id="contactForm" novalidate>
 
-    <label for="visitorEmail">Email Address</label>
-    <input
-        type="email"
-        id="visitorEmail"
-        placeholder="Enter your email"
-        required
-    >
+                <label for="visitorInput">Your Name</label>
 
-    <label for="visitorMessage">Your Message</label>
-    <textarea
-        id="visitorMessage"
-        placeholder="Write your message"
-        rows="5"
-        required
-    ></textarea>
+                <input
+                    type="text"
+                    id="visitorInput"
+                    placeholder="Enter your name"
+                    maxlength="80"
+                    autocomplete="name"
+                >
 
-    <button onclick="welcomeVisitor()">Send Message</button>
-</section>
+                <div class="website-check" aria-hidden="true">
+                    <label for="website">Leave this field empty</label>
 
+                    <input
+                        type="text"
+                        id="website"
+                        name="website"
+                        tabindex="-1"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <label for="visitorEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="visitorEmail"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    maxlength="100"
+                >
+
+                <label for="visitorMessage">Your Message</label>
+
+                <textarea
+                    id="visitorMessage"
+                    placeholder="Write your message"
+                    rows="5"
+                    maxlength="1000"
+                ></textarea>
+
+                <p id="characterCount">0 / 1000 characters</p>
+
+                <button
+                    type="button"
+                    id="sendButton"
+                    onclick="welcomeVisitor()"
+                >
+                    Send Message
+                </button>
+
+                <p id="formStatus" aria-live="polite"></p>
+
+            </form>
+        </section>
 
     </main>
 
-    
-    
-<footer>
-    <h3>YusufZayn Technologies</h3>
+    <footer>
+        <h3>YusufZayn Technologies</h3>
 
-    <p>Technology • Innovation • Security</p>
+        <p>Technology • Innovation • Security</p>
 
-    <p>Building digital solutions for a better future.</p>
+        <p>Building digital solutions for a better future.</p>
 
-    <p>Founder & CEO: Yusuf Mohammed Auwal</p>
-  <p>
-    <a href="privacy.html">Privacy Policy</a>
-  </p>
-  <p>
-    <a href="terms.html">Terms & Conditions</a>
-  </p>
+        <p>Founder & CEO: Yusuf Mohammed Auwal</p>
 
-    <p>© 2026 YusufZayn Technologies. All Rights Reserved.</p>
-</footer>
-  <p>Unauthorized copying or reproduction of website content is prohibited.</p>
+        <p>
+            <a href="privacy.html">Privacy Policy</a>
+        </p>
 
+        <p>
+            <a href="terms.html">Terms & Conditions</a>
+        </p>
+
+        <p>© 2026 YusufZayn Technologies. All Rights Reserved.</p>
+
+        <p>
+            Unauthorized copying or reproduction of website content is prohibited.
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
 
     <script src="script.js"></script>
 
