@@ -93,3 +93,4 @@ document.getElementById("visitorMessage").addEventListener("input", function () 
         characterCount + " / 1000 characters";
 
 });
+

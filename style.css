@@ -600,3 +600,118 @@ input.website-check {
     clip: rect(0, 0, 0, 0) !important;
     white-space: nowrap !important;
 }
+
+/* ==============================
+   PROFESSIONAL PORTFOLIO
+============================== */
+
+#portfolio {
+    background: linear-gradient(145deg, #080D1A, #14223B);
+    padding: 70px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(32, 216, 120, 0.15);
+}
+
+#portfolio h2 {
+    color: #20D878;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px rgba(32, 216, 120, 0.2);
+}
+
+#portfolio > p {
+    color: #FFFFFF;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+#portfolio .container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+#portfolio .container > div {
+    padding: 28px 20px;
+    min-height: 190px;
+    background: linear-gradient(145deg, #14223B, #101B30);
+    border: 1px solid #24513F;
+    border-top: 3px solid #FFD700;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+#portfolio .container > div:hover {
+    transform: translateY(-7px);
+    border-color: #20D878;
+    box-shadow: 0 0 22px rgba(32, 216, 120, 0.25);
+}
+
+#portfolio h3 {
+    color: #20D878;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#portfolio p {
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+#portfolio strong {
+    color: #FFD700;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* MOBILE PORTFOLIO */
+
+@media (max-width: 600px) {
+
+    #portfolio {
+        padding: 55px 15px;
+    }
+
+    #portfolio h2 {
+        font-size: 27px;
+    }
+
+    #portfolio .container {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+        gap: 18px;
+    }
+
+    #portfolio .container > div {
+        min-height: 160px;
+        padding: 23px 17px;
+    }
+
+}
+
+/* PORTFOLIO LIVE PROJECT BUTTON */
+
+.portfolio-link {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 22px;
+    background: linear-gradient(135deg, #20D878, #00A85A);
+    color: #080D1A !important;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #20D878;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(32, 216, 120, 0.2);
+    transition: all 0.3s ease;
+}
+
+.portfolio-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 22px rgba(32, 216, 120, 0.4);
+    background: linear-gradient(135deg, #FFD700, #D6A900);
+}
